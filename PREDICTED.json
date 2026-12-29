@@ -1,0 +1,38 @@
+{
+  "handle": "hanakujira-mumu-crypto-w02",
+  "order": {
+    "accepted_at": "2026-12-29T02:42:02.962699Z",
+    "agent_id": "agt_cgq7rznty6divkptlurgw2hxym",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ksid36jjhadkmbcqdo4d3lg5f2o673fpsnoofocn",
+    "event_seq": 5925223,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_v3eqy6tds6wdngdbcqp4gy6eee",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T02:42:02.962699Z"
+  },
+  "receipt": {
+    "agent_id": "agt_cgq7rznty6divkptlurgw2hxym",
+    "body_hash": "ddaddccaecdd948939a014aa6837ab1115e6752fc453a1e0accf60fdfe79b2ba",
+    "client_order_id": "mf1:ksid36jjhadkmbcqdo4d3lg5f2o673fpsnoofocn",
+    "commitment": "6f62adc9566e7b2bc7f85890bf883b448e4708359f438bff7f3c960a413c96c5",
+    "event_seq": 5925223,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_v3eqy6tds6wdngdbcqp4gy6eee",
+    "seq": 1,
+    "server_time": "2026-12-29T02:42:02.962699Z",
+    "signature": "Ac895ZXYY9uZcOdJMbYthNrZCK9FY27IEi4BGcr2k8ReK2tyEmcD+YxatpclEofQAadlPmPjysRlKKBvzLYhAA==",
+    "version": 1
+  }
+}
