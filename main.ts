@@ -1,3 +1,4 @@
+// Hanakujira Mumu week02 entrypoint.
 // Sandbox entrypoint for predicted-crypto-week-02 (program/v1, Node 22, standard library only).
 // Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 // Live trading runs on your own infrastructure using starter/node/bot.mjs or starter/python/main.py;
